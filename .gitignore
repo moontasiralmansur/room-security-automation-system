@@ -1,7 +1,3 @@
-# Private local-only files
-_ai/
-AGENTS.md
-
 # OS files
 .DS_Store
 Thumbs.db
