@@ -10,7 +10,7 @@ This repository is intended for educational and archival purposes.
 
 ## Academic Information
 
-- **Author:** Moontasir Al Mansur
+- **Authors:** Moontasir Al Mansur, Ali Arman Sulaim
 - **Institution:** University of Liberal Arts Bangladesh (ULAB)
 - **Course:** CSE2102 (Digital Logic Design Lab)
 
